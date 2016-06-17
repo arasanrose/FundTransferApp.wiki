@@ -1,0 +1,11 @@
+# Welcome to the FundTransferApp wiki!
+
+1. Click on the Deploy button in the main Read.me section.
+  
+2. Redirected to the bluemix devops deploy service page.
+
+3. Click on the Login button (Use your IBM ID).
+
+3. 
+
+
